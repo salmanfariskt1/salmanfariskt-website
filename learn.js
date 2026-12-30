@@ -1,11 +1,11 @@
 /* How I learn: search, topic filters and "Show more" so the page stays easy to browse as visuals pile up.
-   Cards are listed newest first in the HTML. Add ?test to the URL to preview the page with many test entries. */
+   Cards are listed newest first in the HTML. Add ?test (or #test) to the URL to preview the page with many test entries. */
 (function () {
   var grid = document.querySelector('.ln-grid');
   if (!grid) return;
   var PAGE = 12;
 
-  if (/[?&]test\b/.test(location.search)) {
+  if (/[?&]test\b/.test(location.search) || location.hash === "#test") {
     var topics = ['Technology', 'Product management', 'Business', 'Strategy', 'Data', 'Leadership', 'Design', 'Finance', 'Marketing', 'Health'];
     var names = ['Pricing models', 'How payments work', 'North star metrics', 'A/B testing', 'Running a discovery sprint', 'How search engines rank', 'Unit economics', 'Writing a PRD',
       'Marketplaces', 'Stakeholder maps', 'Data pipelines', 'How LLMs are trained', 'Go-to-market plans', 'Design systems', 'Retention curves', 'Cloud costs', 'OKRs',
