@@ -1,0 +1,5 @@
+# Browsers must check for a newer copy before reusing a saved one (fast: unchanged files answer 304).
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
