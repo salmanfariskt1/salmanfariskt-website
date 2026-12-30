@@ -1,8 +1,6 @@
 /* How I learn (sample): AI-made printable visuals shown as sheets on a desk, filtered by topic. Scoped to body.ln. */
 .ln { --paper: #fffdf8; --grid: rgba(94, 23, 18, .07); --c-work: #b23a31; --c-money: #c99a3e; --c-decide: #d98c7a; --c-build: #5e1712; --c-lead: #8a6418; }
 
-.ln-sample { margin: 0; padding: 8px var(--gut); text-align: center; font-size: var(--fs-xs); color: var(--ink-2); background: var(--gold-soft); border-bottom: 1px dashed var(--gold); }
-.ln-sample b { color: var(--navy); }
 .ph { background: linear-gradient(90deg, var(--gold) 50%, transparent 0) 0 100% / 6px 1px repeat-x; padding-bottom: 1px; }
 .ln-band .ph { background-image: linear-gradient(90deg, var(--gold-hi) 50%, transparent 0); }
 
@@ -134,4 +132,4 @@
 }
 @media (min-width: 640px) { .ln-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; } }
 @media (min-width: 860px) { .ln-tools { grid-template-columns: 320px minmax(0, 1fr); align-items: center; } }
-@media (min-width: 1100px) { .ln-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .ln-sheet strong { font-size: 1.0625rem; } }
+@media (min-width: 1100px) { .ln-grid { gap: 24px; } }

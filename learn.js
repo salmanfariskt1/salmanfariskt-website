@@ -1,35 +1,9 @@
 /* How I learn: search, topic filters and "Show more" so the page stays easy to browse as visuals pile up.
-   Cards are listed newest first in the HTML. Add ?test (or #test) to the URL to preview the page with many test entries. */
+   Cards are listed newest first in the HTML. */
 (function () {
   var grid = document.querySelector('.ln-grid');
   if (!grid) return;
   var PAGE = 12;
-
-  if (/[?&]test\b/.test(location.search) || location.hash === "#test") {
-    var topics = ['Technology', 'Product management', 'Business', 'Strategy', 'Data', 'Leadership', 'Design', 'Finance', 'Marketing', 'Health'];
-    var names = ['Pricing models', 'How payments work', 'North star metrics', 'A/B testing', 'Running a discovery sprint', 'How search engines rank', 'Unit economics', 'Writing a PRD',
-      'Marketplaces', 'Stakeholder maps', 'Data pipelines', 'How LLMs are trained', 'Go-to-market plans', 'Design systems', 'Retention curves', 'Cloud costs', 'OKRs',
-      'How banks move money', 'Product-led growth', 'Hiring a PM team', 'Supply chains', 'Mobile app release', 'Fraud detection', 'How maps work', 'Negotiation', 'APIs explained',
-      'Subscription businesses', 'Sleep science', 'Brand building', 'Roadmapping'];
-    var real = grid.querySelectorAll('.ln-card');
-    var frag = document.createDocumentFragment();
-    names.forEach(function (n, i) {
-      var c = real[i % real.length].cloneNode(true);
-      var t = topics[(i * 7) % topics.length];
-      c.id = ''; c.setAttribute('data-topic', t); c.setAttribute('data-test', '');
-      c.querySelector('strong').textContent = n;
-      c.querySelector('.ln-what').textContent = 'Test entry to show how the page looks with many visuals.';
-      c.querySelector('.ln-shelf').textContent = t;
-      c.querySelector('.ln-shelf').className = 'ln-shelf ln-t' + (topics.indexOf(t) % 5);
-      var sh = c.querySelector('.ln-sh'), tag = sh.querySelector('.ln-new, .ln-samp');
-      if (tag) tag.remove();
-      sh.insertAdjacentHTML('beforeend', '<span class="ln-samp">Test</span>');
-      c.querySelector('.ln-sheet').setAttribute('href', '#');
-      frag.appendChild(c);
-    });
-    grid.insertBefore(frag, grid.firstChild);
-    document.querySelector('.ln-sample').innerHTML = '<b>Test mode.</b> Cards marked Test are fake, to show how the page looks with many visuals.';
-  }
 
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.ln-card'));
   var input = document.querySelector('.ln-search input');
