@@ -21,7 +21,6 @@ body.pt {
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
 body.pt::before { background: rgba(247, 243, 236, .9); }
-.pt .site-head { background: rgba(247, 243, 236, .86); }
 .pt .site-foot { background: radial-gradient(40rem 18rem at 85% 0%, rgba(153, 38, 31, .55), transparent 70%), radial-gradient(30rem 16rem at 0% 100%, rgba(226, 189, 106, .22), transparent 70%), var(--wine); color: #f4f0e7; }
 .pt .site-foot::before { background: linear-gradient(90deg, transparent, var(--gold-hi), transparent); }
 .vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
