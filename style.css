@@ -324,14 +324,18 @@ h2 { font-size: var(--fs-xl); font-weight: 650; letter-spacing: -0.03em; line-he
 /* About: three sides */
 .sides { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .sides li {
-  position: relative; display: grid; gap: 4px; align-content: start; padding: 22px; border-radius: 20px; background: var(--surface); border: 1px solid var(--rule); box-shadow: var(--shadow);
+  position: relative; display: grid; gap: 4px; grid-template-rows: auto auto auto 1fr; padding: 22px; border-radius: 20px; background: var(--surface); border: 1px solid var(--rule); box-shadow: var(--shadow);
   transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s;
 }
 .sides li:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
 .sd-co { font-weight: 650; font-size: var(--fs-lg); letter-spacing: -0.02em; }
-.sd-how { font-size: var(--fs-sm); color: var(--gold); font-weight: 500; }
-.sd-n { margin-top: 14px; font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem); font-weight: 650; letter-spacing: -0.045em; line-height: 1; font-variant-numeric: tabular-nums; background: linear-gradient(110deg, var(--navy) 20%, var(--sapphire)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.sd-d { font-size: var(--fs-sm); color: var(--ink-2); line-height: 1.6; }
+.sd-role { display: block; margin-top: 2px; font-size: var(--fs-xs); font-weight: 500; letter-spacing: 0; color: var(--ink-3); }
+.sd-win { margin-top: 12px; font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); font-weight: 650; letter-spacing: -0.03em; line-height: 1.2; color: var(--navy); text-wrap: balance; }
+.sd-prob { margin-top: 6px; font-size: var(--fs-sm); color: var(--ink-2); line-height: 1.6; }
+.sd-prob b, .sd-out dt { display: block; font-size: var(--fs-xs); letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--gold); margin-bottom: 2px; }
+.sd-out { align-self: end; margin: 14px 0 0; display: grid; gap: 12px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.sd-out dd { margin: 0; font-size: var(--fs-sm); color: var(--ink-2); line-height: 1.5; }
+.sd-out strong { display: block; font-size: clamp(1.5rem, 1.25rem + 1vw, 1.875rem); font-weight: 650; letter-spacing: -0.04em; line-height: 1.1; font-variant-numeric: tabular-nums; background: linear-gradient(110deg, var(--navy) 20%, var(--sapphire)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .practice { margin-top: 16px; display: grid; gap: 14px; padding: 22px; border-radius: 20px; background: var(--surface); border: 1px solid var(--rule); }
 .practice-lead { font-size: var(--fs-xs); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: var(--ink-3); }
 .practice-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
