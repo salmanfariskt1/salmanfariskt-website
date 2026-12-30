@@ -2,7 +2,7 @@
 (function () {
   var fm = document.getElementById('fm'), fmBtn = document.querySelector('.fm-btn');
   if (fm && fmBtn && typeof fm.showModal === 'function') {
-    fmBtn.addEventListener('click', function () { fm.showModal(); fmBtn.setAttribute('aria-expanded', 'true'); });
+    fmBtn.addEventListener('click', function () { fm.showModal(); fmBtn.setAttribute('aria-expanded', 'true'); var c = [].indexOf.call(fm.querySelectorAll('.fm-list a'), fm.querySelector('.fm-list a[aria-current]')); fm.querySelectorAll('.fm-peek .fs-card').forEach(function (k, j) { k.classList.toggle('on', j === c); }); });
     fm.addEventListener('close', function () { fmBtn.setAttribute('aria-expanded', 'false'); });
     fm.querySelector('.fm-close').addEventListener('click', function () { fm.close(); });
     var cards = fm.querySelectorAll('.fm-peek .fs-card');

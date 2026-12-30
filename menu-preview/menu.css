@@ -135,3 +135,10 @@ html { scroll-padding-top: 24px; }
 }
 .mp-full.pt .pt-deck, .mp-cards.pt .pt-deck { padding-top: 84px; }
 @media (min-width: 1024px) { .js .mp-full.pt .pt-deck, .js .mp-cards.pt .pt-deck { padding-top: 0; } }
+/* Full-screen menu: one-line description under each page on phones; desktop shows the preview card instead */
+.fm-list li { display: grid; }
+.fm-d { margin: 2px 0 14px calc(1.6em + 16px); font-size: .875rem; color: #cdb9ae; }
+@media (min-width: 960px) { .fm-d { display: none; } }
+.fm-list a[aria-current="page"] { color: #e2bd6a; }
+.fm-list a[aria-current="page"]::after { white-space: nowrap; }
+@media (max-width: 559px) { .fm-list a[aria-current="page"]::after { content: none; } }
